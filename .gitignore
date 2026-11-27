@@ -34,3 +34,4 @@ src_cpp/godot-cpp/bin/
 
 /dist
 *.TMP
+/plans
